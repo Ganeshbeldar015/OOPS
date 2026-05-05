@@ -5,7 +5,7 @@ public class StudentCRUD {
 
     static final String URL = "jdbc:mysql://localhost:3306/college";
     static final String USER = "root";
-    static final String PASS = "root"; // change if needed
+    static final String PASS = "Ganesh@1724"; // change if needed
 
     public static void main(String[] args) {
 
@@ -13,7 +13,7 @@ public class StudentCRUD {
 
         try {
             // Load driver
-            Class.forName("com.mysql.cj.jdbc.Driver");
+           Class.forName("com.mysql.cj.jdbc.Driver");
 
             Connection con = DriverManager.getConnection(URL, USER, PASS);
             con.setAutoCommit(false); // transaction
